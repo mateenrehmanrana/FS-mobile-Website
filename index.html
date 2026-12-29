@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FS Mobiles &amp; Studio</title>
+<meta name="claude:search" content="A violet and coral shop website for FS Mobiles & Studio with a crowned FS logo, mobile accessories, photo studio and photocopy services. Visitors build an order list and can ask a small robot chat helper.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<svg class="logo" viewBox="0 0 80 80" role="img" aria-label="FS logo with crown"><path d="M18 30L14 8l14 11L40 4l12 15 14-11-4 22z" fill="#ff6f59"/><text x="40" y="68" text-anchor="middle" font-family="Cinzel,Georgia,serif" font-size="38" font-weight="700" fill="#ff6f59">FS</text></svg>
+<div class="drop"><button aria-haspopup="true">Menu</button><ul><li><a href="#shop">Accessories</a></li><li><a href="#studio">Studio and photocopy</a></li><li><a href="#order">My order</a></li><li><a href="#contact">Contact</a></li></ul></div>
+</header>
+<section class="hero"><h1>FS Mobiles &amp; Studio</h1><p>Chargers, handsfree, cables, studio photos and photocopies under one roof.</p><a href="tel:03049210984">Call 0304 9210984</a><a href="https://wa.me/923049210984" target="_blank" rel="noopener">WhatsApp us</a></section>
+<section id="shop"><h2>Mobile accessories</h2><div class="grid" id="g1"></div></section>
+<section id="studio"><h2>Studio and photocopy</h2><div class="grid" id="g2"></div></section>
+<section id="page" hidden><a href="#shop" style="color:var(--g)">Back to all categories</a><h2 id="ptitle"></h2><div class="grid" id="pgrid"></div></section>
+<section id="order"><h2>My order</h2><div id="list">Your list is empty. Add an item above.</div><p id="total" aria-live="polite" style="font-size:1.3rem;font-weight:600"></p><textarea id="note" rows="2" aria-label="Name and phone model" placeholder="Your name and phone model"></textarea><button id="send">Copy order</button> <button id="clear">Clear</button><p id="msg" role="status"></p></section>
+<section id="contact"><h2>Visit us</h2><p>307 Usama Block, Nestor Colony, Lahore</p><p>Phone: <a href="tel:03049210984">0304 9210984</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=307+Usama+Block+Nestor+Colony+Lahore" target="_blank" rel="noopener">Find us on Google Maps</a></p></section>
+<footer>FS Mobiles &amp; Studio, Lahore</footer>
+<div id="chat" hidden><h3>FS helper</h3><div id="log" aria-live="polite"><p>Hello! Ask me about chargers, cables, handsfree, photos, photocopy or prices.</p></div><input id="q" aria-label="Your question" placeholder="Type and press Enter"><button id="ask">Send</button></div>
+<button id="bot" aria-label="Open chat" aria-expanded="false"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="30" fill="#ff6f59"/><path d="M30 17v-7" stroke="#1c1740" stroke-width="3"/><circle cx="30" cy="10" r="3" fill="#1c1740"/><rect x="13" y="18" width="34" height="27" rx="8" fill="#1c1740"/><circle cx="23" cy="29" r="4" fill="#ff6f59"/><circle cx="37" cy="29" r="4" fill="#ff6f59"/><path d="M23 38h14" stroke="#ff6f59" stroke-width="3"/></svg></button>
+<script src="script.js"></script>
+</body>
+</html>
